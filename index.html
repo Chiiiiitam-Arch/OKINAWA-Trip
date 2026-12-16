@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OKINAWA 2027.01 | 2泊3日 沖縄リゾート旅のしおり</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            halekulani: {
+              navy: '#0B2341',
+              blue: '#163A63',
+              ocean: '#1E5288',
+              aqua: '#4E89AE',
+              sky: '#EBF2F7',
+              sand: '#F8F6F1',
+              cream: '#FDFCF9',
+              gold: '#B89B64',
+              goldLight: '#DFC99B',
+              charcoal: '#24292F',
+              muted: '#5E6873'
+            }
+          },
+          fontFamily: {
+            serifEn: ['"Cormorant Garamond"', 'serif'],
+            serifJp: ['"Noto Serif JP"', 'serif'],
+            sansJp: ['"Noto Sans JP"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: #FDFCF9;
+      color: #24292F;
+    }
+    .font-en { font-family: 'Cormorant Garamond', serif; }
+    .font-jp-serif { font-family: 'Noto Serif JP', serif; }
+
+    .hero-bg {
+      background:
+        linear-gradient(180deg, rgba(11, 35, 65, 0.72) 0%, rgba(11, 35, 65, 0.45) 55%, rgba(253, 252, 249, 1) 100%),
+        radial-gradient(circle at 20% 30%, rgba(78, 137, 174, 0.45), transparent 60%),
+        linear-gradient(135deg, #0B2341 0%, #1E5288 55%, #8BB8D0 100%);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(184, 155, 100, 0.22);
+    }
+
+    .ticket-cutout {
+      position: relative;
+    }
+    .ticket-cutout::before,
+    .ticket-cutout::after {
+      content: '';
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      background-color: #FDFCF9;
+      border-radius: 9999px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 1px solid rgba(184, 155, 100, 0.25);
+      z-index: 10;
+    }
+    .ticket-cutout::before { left: -12px; }
+    .ticket-cutout::after { right: -12px; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #F8F6F1; }
+    ::-webkit-scrollbar-thumb { background: #C5D1DC; border-radius: 999px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-halekulani-blue selection:text-white">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-halekulani-gold/20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-2 h-2 rounded-full bg-halekulani-gold"></span>
+        <span class="font-en text-xl tracking-[0.18em] font-semibold text-halekulani-navy">OKINAWA 2027</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-xs tracking-wider text-halekulani-muted font-medium">
+        <a href="#flights" class="hover:text-halekulani-navy transition">フライト</a>
+        <a href="#stays" class="hover:text-halekulani-navy transition">宿泊ステイ</a>
+        <a href="#itinerary" class="hover:text-halekulani-navy transition">2泊3日日程</a>
+        <a href="#spots" class="hover:text-halekulani-navy transition">3日目ランチ・カフェ候補</a>
+        <a href="#packing" class="hover:text-halekulani-navy transition">持ち物・メモ</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <span class="text-[11px] px-2.5 py-1 rounded-full bg-halekulani-sky text-halekulani-navy font-medium">
+          2027.1.10 – 1.12
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-bg pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 text-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="font-en text-sm sm:text-base tracking-[0.35em] uppercase text-halekulani-goldLight mb-3">
+        PRIVATE TRAVEL GUIDE &amp; ITINERARY
+      </p>
+      <h1 class="font-jp-serif text-3xl sm:text-5xl font-medium tracking-wide leading-tight mb-4">
+        冬の沖縄、ふたりの特等席へ。
+      </h1>
+      <p class="text-sm sm:text-base text-white/85 max-w-xl mx-auto leading-relaxed font-light mb-8">
+        1泊目は北谷の海辺で自由気ままに、2泊目は「ハレクラニ沖縄」の七色の白に包まれる贅沢な2泊3日。<br class="hidden sm:inline">
+        神戸発着フライトから3日目の寄り道カフェ候補までまとめた旅の特設サイトです。
+      </p>
+
+      <!-- Live Countdown -->
+      <div class="inline-block glass-card rounded-2xl px-5 py-4 sm:px-8 sm:py-5 text-halekulani-navy shadow-xl">
+        <div class="text-[11px] tracking-[0.2em] uppercase text-halekulani-gold font-semibold mb-2">
+          COUNTDOWN TO DEPARTURE — 2027.01.10 (SUN) 07:50
+        </div>
+        <div id="countdown" class="grid grid-cols-4 gap-3 sm:gap-6 text-center">
+          <div>
+            <div id="cd-days" class="font-en text-2xl sm:text-4xl font-bold text-halekulani-navy">--</div>
+            <div class="text-[10px] tracking-widest text-halekulani-muted uppercase">Days</div>
+          </div>
+          <div>
+            <div id="cd-hours" class="font-en text-2xl sm:text-4xl font-bold text-halekulani-navy">--</div>
+            <div class="text-[10px] tracking-widest text-halekulani-muted uppercase">Hours</div>
+          </div>
+          <div>
+            <div id="cd-mins" class="font-en text-2xl sm:text-4xl font-bold text-halekulani-navy">--</div>
+            <div class="text-[10px] tracking-widest text-halekulani-muted uppercase">Mins</div>
+          </div>
+          <div>
+            <div id="cd-secs" class="font-en text-2xl sm:text-4xl font-bold text-halekulani-ocean">--</div>
+            <div class="text-[10px] tracking-widest text-halekulani-muted uppercase">Secs</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Summary Badges -->
+      <div class="mt-8 flex flex-wrap justify-center gap-2.5 text-xs">
+        <span class="px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25">
+          ✈️ 神戸(UKB) ⇄ 那覇(OKA)
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25">
+          🏨 1泊目：BLUE STEAK WONDER CHATAN
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25">
+          ✨ 2泊目：ハレクラニ沖縄
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25">
+          🌡️ 1月の沖縄目安：16〜20℃（薄手コート・羽織り推奨）
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 space-y-20 pb-24">
+
+    <!-- Section 1: Flight Tickets -->
+    <section id="flights" class="scroll-mt-20">
+      <div class="text-center mb-8">
+        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">FLIGHT SCHEDULE</p>
+        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">フライト情報（2名）</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Outbound Flight -->
+        <div class="bg-white rounded-2xl border border-halekulani-gold/30 shadow-sm overflow-hidden">
+          <div class="bg-halekulani-navy text-white px-5 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="text-xs px-2 py-0.5 rounded bg-halekulani-gold text-halekulani-navy font-bold">往路</span>
+              <span class="text-sm font-medium">2027年1月10日 (日)</span>
+            </div>
+            <button onclick="copyText('NH 2525', '便名をコピーしました')" class="text-xs bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded transition">
+              6J運航 NH 2525 📋
+            </button>
+          </div>
+          <div class="p-6 ticket-cutout">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="font-en text-3xl font-bold text-halekulani-navy">UKB</div>
+                <div class="text-xs text-halekulani-muted mt-0.5">大阪(神戸)</div>
+                <div class="text-2xl font-bold text-halekulani-navy mt-2">07:50</div>
+              </div>
+              <div class="flex-1 px-4 text-center">
+                <div class="text-[11px] text-halekulani-muted mb-1">2時間10分</div>
+                <div class="relative flex items-center justify-center">
+                  <div class="w-full border-t border-dashed border-halekulani-gold"></div>
+                  <span class="px-2 bg-white text-halekulani-ocean text-sm">✈️</span>
+                </div>
+                <div class="text-[11px] text-halekulani-ocean font-medium mt-1">ソラシドエア機材</div>
+              </div>
+              <div class="text-right">
+                <div class="font-en text-3xl font-bold text-halekulani-navy">OKA</div>
+                <div class="text-xs text-halekulani-muted mt-0.5">沖縄(那覇)</div>
+                <div class="text-2xl font-bold text-halekulani-navy mt-2">10:00</div>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-halekulani-sky flex items-center justify-between text-xs text-halekulani-muted">
+              <span>📱 オンラインチェックイン開始</span>
+              <span class="font-semibold text-halekulani-navy">1月9日(土) 07:50〜</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inbound Flight -->
+        <div class="bg-white rounded-2xl border border-halekulani-gold/30 shadow-sm overflow-hidden">
+          <div class="bg-halekulani-blue text-white px-5 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="text-xs px-2 py-0.5 rounded bg-white text-halekulani-navy font-bold">復路</span>
+              <span class="text-sm font-medium">2027年1月12日 (火)</span>
+            </div>
+            <button onclick="copyText('NH 2530', '便名をコピーしました')" class="text-xs bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded transition">
+              6J運航 NH 2530 📋
+            </button>
+          </div>
+          <div class="p-6 ticket-cutout">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="font-en text-3xl font-bold text-halekulani-navy">OKA</div>
+                <div class="text-xs text-halekulani-muted mt-0.5">沖縄(那覇)</div>
+                <div class="text-2xl font-bold text-halekulani-navy mt-2">20:35</div>
+              </div>
+              <div class="flex-1 px-4 text-center">
+                <div class="text-[11px] text-halekulani-muted mb-1">1時間45分</div>
+                <div class="relative flex items-center justify-center">
+                  <div class="w-full border-t border-dashed border-halekulani-gold"></div>
+                  <span class="px-2 bg-white text-halekulani-ocean text-sm">✈️</span>
+                </div>
+                <div class="text-[11px] text-halekulani-ocean font-medium mt-1">夜便で最終日も満喫</div>
+              </div>
+              <div class="text-right">
+                <div class="font-en text-3xl font-bold text-halekulani-navy">UKB</div>
+                <div class="text-xs text-halekulani-muted mt-0.5">大阪(神戸)</div>
+                <div class="text-2xl font-bold text-halekulani-navy mt-2">22:20</div>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-halekulani-sky flex items-center justify-between text-xs text-halekulani-muted">
+              <span>📱 オンラインチェックイン開始</span>
+              <span class="font-semibold text-halekulani-navy">1月11日(月) 20:35〜</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Two-Stay Accommodation Guide -->
+    <section id="stays" class="scroll-mt-20">
+      <div class="text-center mb-8">
+        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">ACCOMMODATIONS</p>
+        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">宿泊ホテル・ステイガイド</h2>
+        <p class="text-xs sm:text-sm text-halekulani-muted mt-2">雰囲気の異なる2つのステイを満喫する贅沢プラン</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Night 1: BLUE STEAK WONDER CHATAN -->
+        <div class="bg-white rounded-2xl border border-halekulani-gold/30 shadow-sm p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-halekulani-sky text-halekulani-navy">
+                1泊目｜1月10日(日) – 1月11日(月)
+              </span>
+              <span class="text-xs text-halekulani-muted">大人 2名</span>
+            </div>
+            <h3 class="font-en text-2xl font-bold text-halekulani-navy tracking-wide">
+              BLUE STEAK WONDER CHATAN
+            </h3>
+            <p class="text-xs text-halekulani-ocean font-medium mt-1">
+              北谷・宮城海岸（砂辺）エリアのスタイリッシュコンドミニアム
+            </p>
+            <p class="text-sm text-halekulani-charcoal/85 leading-relaxed mt-4">
+              海沿いのカフェや異国情緒あふれる宮城海岸エリアに佇むプライベート空間。到着初日は北谷アメリカンビレッジの散策や海辺のサンセット、翌朝は海沿いのモーニング散歩を楽しめます。
+            </p>
+
+            <div class="mt-5 p-4 rounded-xl bg-halekulani-sand space-y-2.5 text-xs">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="text-halekulani-muted block">住所</span>
+                  <span class="font-medium text-halekulani-navy">沖縄県中頭郡北谷町浜川117-26</span>
+                </div>
+                <button onclick="copyText('沖縄県中頭郡北谷町浜川117-26', '住所をコピーしました')" class="shrink-0 px-2.5 py-1 bg-white border border-halekulani-gold/30 rounded text-halekulani-navy hover:bg-halekulani-sky transition">
+                  コピー
+                </button>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-halekulani-gold/15">
+                <div>
+                  <span class="text-halekulani-muted block">カーナビ用 Map Code</span>
+                  <span class="font-mono font-bold text-sm text-halekulani-ocean">33 584 058*36</span>
+                </div>
+                <button onclick="copyText('33 584 058*36', 'マップコードをコピーしました')" class="shrink-0 px-2.5 py-1 bg-halekulani-navy text-white rounded hover:bg-halekulani-blue transition">
+                  MapCodeコピー
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-halekulani-sky flex items-center justify-between">
+            <span class="text-xs text-halekulani-muted">那覇空港から車で約40分</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=BLUE+STEAK+WONDER+CHATAN+%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E6%B5%9C%E5%B7%9D117-26" target="_blank" rel="noopener" class="text-xs font-semibold text-halekulani-ocean hover:underline">
+              Googleマップで開く →
+            </a>
+          </div>
+        </div>
+
+        <!-- Night 2: Halekulani Okinawa -->
+        <div class="bg-halekulani-navy text-white rounded-2xl border border-halekulani-gold/40 shadow-md p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-halekulani-gold text-halekulani-navy">
+                2泊目｜1月11日(月) – 1月12日(火)
+              </span>
+              <span class="text-xs text-white/75">大人 2名</span>
+            </div>
+            <h3 class="font-jp-serif text-2xl font-medium tracking-wide">
+              ハレクラニ沖縄 <span class="font-en text-base text-halekulani-goldLight block sm:inline sm:ml-1">Halekulani Okinawa</span>
+            </h3>
+            <p class="text-xs text-halekulani-goldLight mt-1">
+              「天国にふさわしい館」— 七色の白に包まれるラグジュアリーリゾート
+            </p>
+            <p class="text-sm text-white/85 leading-relaxed mt-4">
+              沖縄海岸国定公園内の恩納村・名嘉真に位置する全室オーシャンビューリゾート。1月でも快適に過ごせる温水インドアプールや天然温泉・スパ、極上のダイニングで特別な時間を。
+            </p>
+
+            <div class="mt-5 p-4 rounded-xl bg-white/10 space-y-2.5 text-xs">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="text-white/65 block">住所</span>
+                  <span class="font-medium text-white">沖縄県国頭郡恩納村名嘉真1967-1</span>
+                </div>
+                <button onclick="copyText('沖縄県国頭郡恩納村名嘉真1967-1', '住所をコピーしました')" class="shrink-0 px-2.5 py-1 bg-white/15 hover:bg-white/25 rounded text-white transition">
+                  コピー
+                </button>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-white/15">
+                <div>
+                  <span class="text-white/65 block">チェックイン / アウト</span>
+                  <span class="font-medium text-halekulani-goldLight">IN 15:00 / OUT 12:00</span>
+                </div>
+                <span class="text-[11px] px-2 py-0.5 rounded bg-white/10">北谷から車で約45分</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-white/15 flex items-center justify-between">
+            <span class="text-xs text-white/70">温水インドアプール・温泉完備</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%AC%E3%82%AF%E3%83%A9%E3%83%8B%E6%B2%96%E7%B8%84" target="_blank" rel="noopener" class="text-xs font-semibold text-halekulani-goldLight hover:underline">
+              Googleマップで開く →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive 3-Day Itinerary -->
+    <section id="itinerary" class="scroll-mt-20">
+      <div class="text-center mb-8">
+        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">ITINERARY</p>
+        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">2泊3日 タイムライン</h2>
+        <p class="text-xs sm:text-sm text-halekulani-muted mt-2">
+          Day 3のランチ・カフェは候補からワンタップで決定＆入れ替えができます
+        </p>
+      </div>
+
+      <!-- Day Tabs -->
+      <div class="flex justify-center gap-2 sm:gap-3 mb-8">
+        <button onclick="selectDay(1)" id="tab-day-1" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-halekulani-navy text-white shadow">
+          Day 1 <span class="font-normal opacity-80 ml-1">1/10(日) 北谷</span>
+        </button>
+        <button onclick="selectDay(2)" id="tab-day-2" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky">
+          Day 2 <span class="font-normal opacity-80 ml-1">1/11(月) ハレクラニ</span>
+        </button>
+        <button onclick="selectDay(3)" id="tab-day-3" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky">
+          Day 3 <span class="font-normal opacity-80 ml-1">1/12(火) 恩納〜那覇</span>
+        </button>
+      </div>
+
+      <!-- Day 3 Special Candidate Picker Banner -->
+      <div id="day3-picker" class="hidden mb-8 bg-gradient-to-r from-halekulani-sky via-white to-halekulani-sand border border-halekulani-gold/35 rounded-2xl p-5 sm:p-6 shadow-sm">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
+          <div>
+            <span class="text-[11px] font-bold tracking-wider uppercase text-halekulani-gold">DAY 3 SELECTOR</span>
+            <h3 class="font-jp-serif text-lg text-halekulani-navy font-medium">
+              3日目（1/12）の立ち寄りランチ＆カフェを相談して決めよう
+            </h3>
+          </div>
+          <span class="text-xs text-halekulani-muted">「これに決定」を押すと下のタイムラインに反映されます</span>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-5">
+          <!-- Lunch Selector -->
+          <div class="bg-white/90 rounded-xl p-4 border border-halekulani-gold/20">
+            <div class="text-xs font-bold text-halekulani-navy mb-2.5 flex items-center gap-1.5">
+              <span>🍽️ 12:45 ランチ候補（恩納村〜読谷エリア）</span>
+            </div>
+            <div id="lunch-options" class="space-y-2"></div>
+          </div>
+
+          <!-- Cafe Selector -->
+          <div class="bg-white/90 rounded-xl p-4 border border-halekulani-gold/20">
+            <div class="text-xs font-bold text-halekulani-navy mb-2.5 flex items-center gap-1.5">
+              <span>☕ 15:00 カフェ＆お土産候補（北谷〜浦添・那覇）</span>
+            </div>
+            <div id="cafe-options" class="space-y-2"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline List -->
+      <div class="bg-white rounded-2xl border border-halekulani-gold/25 shadow-sm p-5 sm:p-8">
+        <div id="timeline-container" class="space-y-6 relative before:content-[''] before:absolute before:left-[19px] sm:before:left-[83px] before:top-2 before:bottom-2 before:w-[1.5px] before:bg-halekulani-gold/30">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Add Custom Event Form -->
+        <form onsubmit="addCustomEvent(event)" class="mt-8 pt-6 border-t border-halekulani-sky flex flex-col sm:flex-row gap-2.5">
+          <input type="time" id="new-time" value="14:00" required class="px-3 py-2 text-xs rounded-lg border border-halekulani-gold/30 bg-halekulani-sand focus:outline-none focus:border-halekulani-navy" />
+          <input type="text" id="new-title" placeholder="予定を追加（例：Instagramで見つけたカフェに行く）" required class="flex-1 px-3.5 py-2 text-xs rounded-lg border border-halekulani-gold/30 bg-halekulani-sand focus:outline-none focus:border-halekulani-navy" />
+          <input type="text" id="new-note" placeholder="メモ・エリア（任意）" class="sm:w-48 px-3.5 py-2 text-xs rounded-lg border border-halekulani-gold/30 bg-halekulani-sand focus:outline-none focus:border-halekulani-navy" />
+          <button type="submit" class="px-4 py-2 rounded-lg bg-halekulani-navy text-white text-xs font-semibold hover:bg-halekulani-blue transition shrink-0">
+            + 予定を追加
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 4: Curated Spots & Day 3 Candidates -->
+    <section id="spots" class="scroll-mt-20">
+      <div class="text-center mb-8">
+        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">CURATED SPOTS</p>
+        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">3日目ランチ・カフェ＆立ち寄り候補リスト</h2>
+        <p class="text-xs sm:text-sm text-halekulani-muted mt-2">
+          ハレクラニ沖縄チェックアウト後（12:00）から那覇空港へ向かうルート沿いの厳選スポット
+        </p>
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="flex flex-wrap justify-center gap-2 mb-6">
+        <button onclick="filterSpots('all')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-halekulani-navy text-white" data-cat="all">
+          すべて表示
+        </button>
+        <button onclick="filterSpots('day3-lunch')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30" data-cat="day3-lunch">
+          🍽️ 3日目ランチ候補
+        </button>
+        <button onclick="filterSpots('day3-cafe')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30" data-cat="day3-cafe">
+          ☕ 3日目カフェ候補
+        </button>
+        <button onclick="filterSpots('chatan')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30" data-cat="chatan">
+          🌴 1日目・北谷エリア
+        </button>
+        <button onclick="filterSpots('onna')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30" data-cat="onna">
+          ✨ 2日目・恩納村エリア
+        </button>
+      </div>
+
+      <div id="spots-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Section 5: Packing & Shared Memo -->
+    <section id="packing" class="scroll-mt-20">
+      <div class="text-center mb-8">
+        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">CHECKLIST &amp; NOTES</p>
+        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">1月の沖縄 持ち物＆共有メモ</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Packing List -->
+        <div class="bg-white rounded-2xl border border-halekulani-gold/25 p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-semibold text-sm text-halekulani-navy">🧳 パッキングリスト（1月仕様）</h3>
+            <span id="packing-progress" class="text-xs font-semibold text-halekulani-ocean">0 / 0</span>
+          </div>
+          <div class="w-full h-1.5 bg-halekulani-sky rounded-full overflow-hidden mb-4">
+            <div id="packing-bar" class="h-full bg-halekulani-gold transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div id="packing-list" class="space-y-2 text-xs">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Travel Memo -->
+        <div class="bg-white rounded-2xl border border-halekulani-gold/25 p-6 shadow-sm flex flex-col">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-semibold text-sm text-halekulani-navy">📝 予約番号・行きたいお店メモ</h3>
+            <span id="memo-status" class="text-[11px] text-halekulani-muted">自動保存されます</span>
+          </div>
+          <textarea id="travel-memo" rows="10" class="w-full flex-1 p-3.5 rounded-xl bg-halekulani-sand border border-halekulani-gold/25 text-xs leading-relaxed focus:outline-none focus:border-halekulani-navy" placeholder="レンタカーの予約番号や、Instagramで見つけたお店の名前・URLなどをここにメモできます。"></textarea>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-halekulani-navy text-white/80 py-10 px-4 text-center">
+    <p class="font-en text-lg tracking-[0.25em] text-halekulani-goldLight">HAVE A WONDERFUL JOURNEY</p>
+    <p class="text-xs mt-2 text-white/60">2027.01.10 – 01.12 | CHATAN &amp; HALEKULANI OKINAWA</p>
+    <button onclick="resetAllData()" class="mt-5 text-[11px] text-white/40 hover:text-white/75 underline">
+      初期状態にリセット
+    </button>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 bg-halekulani-navy text-white text-xs px-4 py-3 rounded-xl shadow-lg border border-halekulani-gold/40 opacity-0 pointer-events-none transition-opacity duration-300">
+    コピーしました
+  </div>
+
+  <script>
+    // Target Departure: 2027-01-10 07:50:00 JST
+    const DEPARTURE_DATE = new Date('2027-01-10T07:50:00+09:00').getTime();
+
+    const DAY3_LUNCH_CANDIDATES = [
+      {
+        id: 'paanilani',
+        name: 'ハワイアンパンケーキハウス パニラニ',
+        area: '恩納村・瀬良垣（ハレクラニから車で約5分）',
+        desc: 'ナッツソースパンケーキやスパムエッグなど、ハワイ気分が続く人気ブランチ＆ランチ。'
+      },
+      {
+        id: 'banta',
+        name: '星野リゾート バンタカフェ＆オールーグリル',
+        area: '読谷村（ハレクラニから車で約25分）',
+        desc: '圧倒的な海辺の絶景カフェ＆本格グリルレストラン。写真映えも抜群！'
+      },
+      {
+        id: 'hanahou',
+        name: 'カフェ＆レストラン hana hou（ハナホウ）',
+        area: '恩納村・真栄田（ハレクラニから車で約20分）',
+        desc: '落ち着いた雰囲気でタコライスや沖縄食材のプレートランチが楽しめる隠れ家カフェ。'
+      }
+    ];
+
+    const DAY3_CAFE_CANDIDATES = [
+      {
+        id: 'minatogawa',
+        name: '港川ステイツサイドタウン（oHacorte ほか）',
+        area: '浦添市（那覇空港まで車で約25分）',
+        desc: '外国人住宅を改装したレトロ可愛い街並み。フルーツタルト専門店や焙煎コーヒー巡りに最適。'
+      },
+      {
+        id: 'zhyvago',
+        name: 'ZHYVAGO COFFEE ROASTERY（ジバゴ）',
+        area: '北谷・美浜（那覇空港まで車で約35分）',
+        desc: '海辺の本格ロースタリーカフェ。アメリカ西海岸のような空間でラテ＆スイーツ休憩。'
+      },
+      {
+        id: 'tmcoffee',
+        name: 'T&M COFFEE（国際通り近く）',
+        area: '那覇・牧志（那覇空港までゆいレール/車で約15分）',
+        desc: '空港へ向かう前のラスト立ち寄りに便利な自家焙煎カフェ。国際通りのお土産探しとも好相性。'
+      }
+    ];
+
+    const CURATED_SPOTS = [
+      {
+        id: 'spot-1',
+        category: 'day3-lunch',
+        tag: '3日目ランチ候補',
+        title: 'ハワイアンパンケーキハウス パニラニ',
+        area: '恩納村・瀬良垣',
+        drive: 'ハレクラニから車で約5分',
+        desc: 'ハレクラニ沖縄チェックアウト直後に立ち寄りやすい名店。濃厚ナッツソースパンケーキは2人でシェアもおすすめ。',
+        mapQuery: 'ハワイアンパンケーキハウス パニラニ 恩納村'
+      },
+      {
+        id: 'spot-2',
+        category: 'day3-lunch',
+        tag: '3日目ランチ候補',
+        title: 'バンタカフェ＆オールーグリル',
+        area: '読谷村・儀間',
+        drive: 'ハレクラニから車で約25分',
+        desc: '海を見下ろす絶景カフェとグリルダイニング。1月の澄んだ青い海を眺めながらゆったりランチができます。',
+        mapQuery: '星野リゾート バンタカフェ 読谷村'
+      },
+      {
+        id: 'spot-3',
+        category: 'day3-lunch',
+        tag: '3日目ランチ候補',
+        title: 'シーサイドドライブイン / hana hou',
+        area: '恩納村・仲泊〜真栄田',
+        drive: 'ハレクラニから車で約15〜20分',
+        desc: '恩納村の海沿い国道58号線ルートで立ち寄りやすい人気店。レトロな老舗かおしゃれカフェか気分で選択！',
+        mapQuery: '恩納村 カフェ ランチ'
+      },
+      {
+        id: 'spot-4',
+        category: 'day3-cafe',
+        tag: '3日目カフェ候補',
+        title: '港川ステイツサイドタウン（oHacorte）',
+        area: '浦添市・港川',
+        drive: '那覇空港まで車で約25分',
+        desc: '白い平屋の外国人住宅が並ぶ人気エリア。季節のフルーツタルトやカヌレ、雑貨屋巡りが楽しめます。',
+        mapQuery: '港川ステイツサイドタウン 浦添'
+      },
+      {
+        id: 'spot-5',
+        category: 'day3-cafe',
+        tag: '3日目カフェ候補',
+        title: 'ZHYVAGO COFFEE ROASTERY',
+        area: '北谷町・美浜',
+        drive: '那覇空港まで車で約35分',
+        desc: '海を眺めながら本格エスプレッソと焼き菓子を楽しめる洗練されたロースタリーカフェ。',
+        mapQuery: 'ZHYVAGO COFFEE ROASTERY 北谷'
+      },
+      {
+        id: 'spot-6',
+        category: 'day3-cafe',
+        tag: '3日目カフェ候補',
+        title: 'T&M COFFEE / 国際通りお土産散策',
+        area: '那覇市・牧志',
+        drive: '那覇空港まで車で約15分',
+        desc: 'レンタカー返却前後の時間調整にぴったり。空港近くで渋滞の心配も少ない安心ルート。',
+        mapQuery: 'T&M COFFEE 那覇'
+      },
+      {
+        id: 'spot-7',
+        category: 'chatan',
+        tag: '1日目・北谷エリア',
+        title: '美浜アメリカンビレッジ・サンセット散歩',
+        area: '北谷町・美浜',
+        drive: '1泊目ホテルから車で約6分',
+        desc: '10:00那覇着のあと、北谷エリアでランチ＆チェックイン。夕暮れ時の海辺ボードウォーク散歩が最高です。',
+        mapQuery: '美浜アメリカンビレッジ'
+      },
+      {
+        id: 'spot-8',
+        category: 'chatan',
+        tag: '1日目・北谷エリア',
+        title: '宮城海岸（砂辺）モーニングカフェ巡り',
+        area: '北谷町・宮城',
+        drive: '1泊目ホテルから徒歩圏内',
+        desc: '2日目の朝は、1泊目ホテルすぐ近くの宮城海岸沿いで海風を感じながらモーニングコーヒーを。',
+        mapQuery: '北谷町 宮城海岸 カフェ'
+      },
+      {
+        id: 'spot-9',
+        category: 'onna',
+        tag: '2日目・恩納村エリア',
+        title: 'ハレクラニ沖縄 インドアプール＆スパ',
+        area: '恩納村・名嘉真',
+        drive: '2泊目ステイ館内',
+        desc: '15:00チェックイン後はホテルステイを満喫。1月でも温かい屋内プールやサンセットバーでのひとときを。',
+        mapQuery: 'ハレクラニ沖縄'
+      }
+    ];
+
+    const DEFAULT_ITINERARY = {
+      1: [
+        { time: '07:50', title: '神戸空港（UKB）出発 — NH 2525（6J運航）', note: '7:10頃までに空港到着・手荷物預け' },
+        { time: '10:00', title: '那覇空港（OKA）到着・レンタカー受取', note: '那覇から北谷エリアへドライブ（約40分）' },
+        { time: '12:00', title: '北谷エリアで沖縄ランチ', note: '海沿いカフェやタコライス・沖縄そばなど' },
+        { time: '15:00', title: 'BLUE STEAK WONDER CHATAN チェックイン', note: 'Map Code: 33 584 058*36 / 2名宿泊' },
+        { time: '17:00', title: '美浜アメリカンビレッジ・サンセット散策＆ディナー', note: '夜のライトアップも綺麗です' }
+      ],
+      2: [
+        { time: '09:00', title: '宮城海岸（砂辺）お散歩＆海辺モーニング', note: 'ホテル周辺の人気カフェで朝食' },
+        { time: '11:00', title: 'BLUE STEAK WONDER CHATAN チェックアウト', note: '西海岸を北上して恩納村エリアへ（約45分）' },
+        { time: '12:30', title: '恩納村エリアでランチ＆万座毛ドライブ', note: '絶景スポット立ち寄り' },
+        { time: '15:00', title: 'ハレクラニ沖縄 チェックイン', note: 'ウェルカムドリンク＆お部屋でゆったり' },
+        { time: '16:30', title: '温水インドアプール・サンセット鑑賞・ディナー', note: '七色の白に包まれる贅沢な夜' }
+      ],
+      3: [
+        { time: '08:30', title: 'ハレクラニ沖縄で優雅な朝食＆朝散歩', note: 'チェックアウトまでリゾート満喫' },
+        { time: '12:00', title: 'ハレクラニ沖縄 チェックアウト', note: '名残惜しいけれど那覇方面へ出発！' },
+        { time: '12:45', title: '【ランチ】ハワイアンパンケーキハウス パニラニ', note: '恩納村・瀬良垣（ハレクラニから車で約5分）', slot: 'lunch' },
+        { time: '15:00', title: '【カフェ＆お土産】港川ステイツサイドタウン（oHacorte ほか）', note: '浦添市（那覇空港まで車で約25分）', slot: 'cafe' },
+        { time: '18:30', title: 'レンタカー返却・那覇空港（OKA）到着', note: '空港でお土産最終チェック＆軽食' },
+        { time: '20:35', title: '那覇空港（OKA）出発 — NH 2530（6J運航）', note: '22:20 神戸空港（UKB）到着予定' }
+      ]
+    };
+
+    const DEFAULT_PACKING = [
+      { id: 'p1', text: '航空券QRコード / オンラインチェックイン準備', done: false },
+      { id: 'p2', text: '運転免許証・ETCカード・クレジットカード', done: false },
+      { id: 'p3', text: '1月用の羽織り（トレンチ・ライトダウン・カーディガン）', done: false },
+      { id: 'p4', text: '水着（ハレクラニ沖縄の温水インドアプール用）', done: false },
+      { id: 'p5', text: 'スマートカジュアル服（ホテルディナー用）', done: false },
+      { id: 'p6', text: 'サングラス・日焼け止め（冬の沖縄も紫外線あり）', done: false },
+      { id: 'p7', text: 'スマホ充電器・モバイルバッテリー', done: false },
+      { id: 'p8', text: '常備薬・酔い止め・スキンケア用品', done: false }
+    ];
+
+    let currentDay = 1;
+    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary')) || DEFAULT_ITINERARY;
+    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing')) || DEFAULT_PACKING;
+    let selectedLunchId = localStorage.getItem('okinawa2027_lunch') || 'paanilani';
+    let selectedCafeId = localStorage.getItem('okinawa2027_cafe') || 'minatogawa';
+
+    // Countdown Timer
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, DEPARTURE_DATE - now);
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // Toast
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2200);
+    }
+
+    function copyText(text, msg) {
+      navigator.clipboard.writeText(text).then(() => showToast(msg));
+    }
+
+    // Day Selection & Timeline
+    function selectDay(day) {
+      currentDay = day;
+      document.querySelectorAll('.day-tab').forEach((btn, idx) => {
+        if (idx + 1 === day) {
+          btn.className = 'day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-halekulani-navy text-white shadow';
+        } else {
+          btn.className = 'day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky';
+        }
+      });
+
+      const picker = document.getElementById('day3-picker');
+      if (day === 3) {
+        picker.classList.remove('hidden');
+        renderDay3Selectors();
+      } else {
+        picker.classList.add('hidden');
+      }
+
+      renderTimeline();
+    }
+
+    function renderDay3Selectors() {
+      const lunchContainer = document.getElementById('lunch-options');
+      lunchContainer.innerHTML = DAY3_LUNCH_CANDIDATES.map(item => {
+        const active = item.id === selectedLunchId;
+        return `
+          <div class="p-2.5 rounded-lg border ${active ? 'border-halekulani-navy bg-halekulani-sky/60' : 'border-gray-200 bg-white'} flex items-start justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold text-halekulani-navy">${item.name}</div>
+              <div class="text-[11px] text-halekulani-ocean">${item.area}</div>
+              <div class="text-[11px] text-halekulani-muted mt-0.5">${item.desc}</div>
+            </div>
+            <button onclick="chooseDay3Spot('lunch', '${item.id}')" class="shrink-0 px-2.5 py-1 rounded text-[11px] font-semibold ${active ? 'bg-halekulani-navy text-white' : 'bg-halekulani-sand text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky'}">
+              ${active ? '選択中 ✓' : 'これに決定'}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      const cafeContainer = document.getElementById('cafe-options');
+      cafeContainer.innerHTML = DAY3_CAFE_CANDIDATES.map(item => {
+        const active = item.id === selectedCafeId;
+        return `
+          <div class="p-2.5 rounded-lg border ${active ? 'border-halekulani-navy bg-halekulani-sky/60' : 'border-gray-200 bg-white'} flex items-start justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold text-halekulani-navy">${item.name}</div>
+              <div class="text-[11px] text-halekulani-ocean">${item.area}</div>
+              <div class="text-[11px] text-halekulani-muted mt-0.5">${item.desc}</div>
+            </div>
+            <button onclick="chooseDay3Spot('cafe', '${item.id}')" class="shrink-0 px-2.5 py-1 rounded text-[11px] font-semibold ${active ? 'bg-halekulani-navy text-white' : 'bg-halekulani-sand text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky'}">
+              ${active ? '選択中 ✓' : 'これに決定'}
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function chooseDay3Spot(slot, id) {
+      if (slot === 'lunch') {
+        selectedLunchId = id;
+        localStorage.setItem('okinawa2027_lunch', id);
+        const chosen = DAY3_LUNCH_CANDIDATES.find(x => x.id === id);
+        const target = itinerary[3].find(e => e.slot === 'lunch');
+        if (target && chosen) {
+          target.title = `【ランチ】${chosen.name}`;
+          target.note = chosen.area;
+        }
+      } else {
+        selectedCafeId = id;
+        localStorage.setItem('okinawa2027_cafe', id);
+        const chosen = DAY3_CAFE_CANDIDATES.find(x => x.id === id);
+        const target = itinerary[3].find(e => e.slot === 'cafe');
+        if (target && chosen) {
+          target.title = `【カフェ＆お土産】${chosen.name}`;
+          target.note = chosen.area;
+        }
+      }
+      saveItinerary();
+      renderDay3Selectors();
+      renderTimeline();
+      showToast('3日目のタイムラインに反映しました！');
+    }
+
+    function renderTimeline() {
+      const container = document.getElementById('timeline-container');
+      const items = itinerary[currentDay] || [];
+      items.sort((a, b) => a.time.localeCompare(b.time));
+
+      container.innerHTML = items.map((item, index) => `
+        <div class="relative flex items-start gap-4 sm:gap-6 group">
+          <div class="hidden sm:block w-14 text-right font-en text-base font-bold text-halekulani-navy pt-0.5 shrink-0">
+            ${item.time}
+          </div>
+          <div class="w-10 h-10 rounded-full bg-halekulani-sky border-2 border-halekulani-gold flex items-center justify-center text-xs font-bold text-halekulani-navy shrink-0 z-10">
+            ${index + 1}
+          </div>
+          <div class="flex-1 bg-halekulani-sand/70 rounded-xl p-4 border border-halekulani-gold/15 flex items-start justify-between gap-3">
+            <div>
+              <span class="sm:hidden inline-block font-en text-sm font-bold text-halekulani-ocean mr-2">${item.time}</span>
+              <h4 class="font-semibold text-sm sm:text-base text-halekulani-navy inline sm:block">${item.title}</h4>
+              ${item.note ? `<p class="text-xs text-halekulani-muted mt-1">${item.note}</p>` : ''}
+            </div>
+            <button onclick="deleteEvent(${index})" title="削除" class="text-xs text-gray-400 hover:text-red-500 opacity-70 sm:opacity-0 group-hover:opacity-100 transition px-1.5 py-0.5">
+              ✕
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addCustomEvent(e) {
+      e.preventDefault();
+      const time = document.getElementById('new-time').value;
+      const title = document.getElementById('new-title').value.trim();
+      const note = document.getElementById('new-note').value.trim();
+      if (!title) return;
+
+      itinerary[currentDay].push({ time, title, note });
+      saveItinerary();
+      renderTimeline();
+      document.getElementById('new-title').value = '';
+      document.getElementById('new-note').value = '';
+      showToast(`Day ${currentDay} に予定を追加しました`);
+    }
+
+    function deleteEvent(index) {
+      itinerary[currentDay].splice(index, 1);
+      saveItinerary();
+      renderTimeline();
+      showToast('予定を削除しました');
+    }
+
+    function saveItinerary() {
+      localStorage.setItem('okinawa2027_itinerary', JSON.stringify(itinerary));
+    }
+
+    // Spots Grid
+    function filterSpots(category) {
+      document.querySelectorAll('.spot-filter').forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.className = 'spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-halekulani-navy text-white';
+        } else {
+          btn.className = 'spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30';
+        }
+      });
+      renderSpots(category);
+    }
+
+    function renderSpots(category = 'all') {
+      const grid = document.getElementById('spots-grid');
+      const filtered = category === 'all' ? CURATED_SPOTS : CURATED_SPOTS.filter(s => s.category === category);
+
+      grid.innerHTML = filtered.map(spot => `
+        <div class="bg-white rounded-2xl border border-halekulani-gold/25 p-5 shadow-sm flex flex-col justify-between hover:border-halekulani-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-halekulani-sky text-halekulani-navy">
+                ${spot.tag}
+              </span>
+              <span class="text-[11px] text-halekulani-muted">${spot.area}</span>
+            </div>
+            <h3 class="font-bold text-base text-halekulani-navy leading-snug">${spot.title}</h3>
+            <p class="text-[11px] font-medium text-halekulani-ocean mt-1">🚗 ${spot.drive}</p>
+            <p class="text-xs text-halekulani-charcoal/80 leading-relaxed mt-3">${spot.desc}</p>
+          </div>
+          <div class="mt-5 pt-3.5 border-t border-halekulani-sky flex items-center justify-between gap-2">
+            <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(spot.mapQuery)}" target="_blank" rel="noopener" class="text-xs text-halekulani-ocean font-medium hover:underline">
+              地図を見る ↗
+            </a>
+            <button onclick="quickAddSpotToDay3('${spot.title}', '${spot.area}（${spot.drive}）')" class="px-3 py-1.5 rounded-lg bg-halekulani-sand hover:bg-halekulani-navy hover:text-white text-halekulani-navy border border-halekulani-gold/30 text-xs font-semibold transition">
+              + Day 3に追加
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function quickAddSpotToDay3(title, note) {
+      itinerary[3].push({ time: '14:00', title, note });
+      saveItinerary();
+      selectDay(3);
+      document.getElementById('itinerary').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Day 3 に「${title}」を追加しました`);
+    }
+
+    // Packing & Memo
+    function renderPacking() {
+      const list = document.getElementById('packing-list');
+      const doneCount = packing.filter(p => p.done).length;
+      document.getElementById('packing-progress').textContent = `${doneCount} / ${packing.length}`;
+      document.getElementById('packing-bar').style.width = `${Math.round((doneCount / packing.length) * 100)}%`;
+
+      list.innerHTML = packing.map((item, idx) => `
+        <label class="flex items-center gap-2.5 p-2 rounded-lg hover:bg-halekulani-sand cursor-pointer transition">
+          <input type="checkbox" ${item.done ? 'checked' : ''} onchange="togglePacking(${idx})" class="w-4 h-4 rounded accent-halekulani-navy" />
+          <span class="${item.done ? 'line-through text-gray-400' : 'text-halekulani-charcoal'}">${item.text}</span>
+        </label>
+      `).join('');
+    }
+
+    function togglePacking(idx) {
+      packing[idx].done = !packing[idx].done;
+      localStorage.setItem('okinawa2027_packing', JSON.stringify(packing));
+      renderPacking();
+    }
+
+    const memoEl = document.getElementById('travel-memo');
+    memoEl.value = localStorage.getItem('okinawa2027_memo') ||
+`【1泊目】BLUE STEAK WONDER CHATAN
+・住所：沖縄県中頭郡北谷町浜川117-26
+・Map Code：33 584 058*36
+
+【2泊目】ハレクラニ沖縄
+・住所：沖縄県国頭郡恩納村名嘉真1967-1
+
+【行きたいお店メモ】
+・Instagramで見つけた3日目候補のお店：
+`;
+
+    memoEl.addEventListener('input', () => {
+      localStorage.setItem('okinawa2027_memo', memoEl.value);
+      document.getElementById('memo-status').textContent = '保存しました ✓';
+      setTimeout(() => {
+        document.getElementById('memo-status').textContent = '自動保存されます';
+      }, 1500);
+    });
+
+    function resetAllData() {
+      if (confirm('編集した日程やメモを初期状態に戻しますか？')) {
+        localStorage.removeItem('okinawa2027_itinerary');
+        localStorage.removeItem('okinawa2027_packing');
+        localStorage.removeItem('okinawa2027_memo');
+        localStorage.removeItem('okinawa2027_lunch');
+        localStorage.removeItem('okinawa2027_cafe');
+        location.reload();
+      }
+    }
+
+    // Initial Render
+    selectDay(1);
+    renderSpots('all');
+    renderPacking();
+  </script>
+</body>
+</html>
