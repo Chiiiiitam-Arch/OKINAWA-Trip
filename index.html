@@ -405,24 +405,24 @@
               </span>
               <span class="text-xs text-halekulani-muted">じゃらん予約</span>
             </div>
-            <h3 class="font-jp-serif text-lg sm:text-xl font-medium text-halekulani-navy">
-              源河源吉琉球ガラス工房 — 吹きガラス体験
+            <h3 class="font-jp-serif text-lg sm:text-xl font-medium text-halekulani-navy leading-snug">
+              <span class="inline-block">源河源吉琉球ガラス工房</span><br class="sm:hidden"><span class="hidden sm:inline"> — </span><span class="text-base sm:text-xl text-halekulani-ocean sm:text-halekulani-navy">吹きガラス体験</span>
             </h3>
-            <p class="text-xs text-halekulani-ocean font-medium mt-1">
+            <p class="text-xs text-halekulani-ocean font-medium mt-1.5">
               2027/1/11(月) 10:15〜11:15（撮影自由・後日郵送OK）
             </p>
 
             <div class="mt-4 p-4 rounded-xl bg-white/85 space-y-2 text-xs border border-halekulani-gold/15">
               <div class="flex items-start justify-between gap-2">
                 <div>
-                  <span class="text-halekulani-muted block">所在地（Googleマップ検索推奨）</span>
-                  <span class="font-medium text-halekulani-navy">〒904-0301 沖縄県中頭郡読谷村字座喜味1369-1</span>
+                  <span class="text-halekulani-muted block">所在地（〒904-0301）</span>
+                  <span class="font-medium text-halekulani-navy whitespace-nowrap">沖縄県中頭郡読谷村字座喜味1369-1</span>
                 </div>
                 <button onclick="copyText('沖縄県中頭郡読谷村字座喜味1369-1', '工房の住所をコピーしました')" class="shrink-0 px-2.5 py-1 bg-halekulani-sand border border-halekulani-gold/30 rounded text-halekulani-navy hover:bg-halekulani-sky transition">
                   コピー
                 </button>
               </div>
-              <div class="pt-2 border-t border-halekulani-gold/15 text-halekulani-muted">
+              <div class="pt-2 border-t border-halekulani-gold/15 text-halekulani-muted leading-relaxed">
                 受付で「じゃらん予約」と伝達。3日目は古宇利島方面へ北上するため<strong>郵送受取</strong>がスムーズです。
               </div>
             </div>
@@ -451,30 +451,37 @@
       </div>
 
       <!-- Day Tabs -->
-      <div class="flex justify-center gap-2 sm:gap-3 mb-8">
-        <button onclick="selectDay(1)" id="tab-day-1" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-halekulani-navy text-white shadow">
-          Day 1 <span class="font-normal opacity-80 ml-1">1/10(日) 中部・北谷</span>
+      <div class="grid grid-cols-3 gap-2 sm:flex sm:justify-center sm:gap-3 mb-8">
+        <button onclick="selectDay(1)" id="tab-day-1" class="day-tab px-2 sm:px-6 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-semibold transition bg-halekulani-navy text-white shadow leading-tight">
+          <span class="block sm:inline">Day 1</span>
+          <span class="block sm:inline text-[11px] sm:text-sm font-normal opacity-85 sm:ml-1.5 whitespace-nowrap">1/10(日) 中部・北谷</span>
         </button>
-        <button onclick="selectDay(2)" id="tab-day-2" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky">
-          Day 2 <span class="font-normal opacity-80 ml-1">1/11(月) 読谷・恩納</span>
+        <button onclick="selectDay(2)" id="tab-day-2" class="day-tab px-2 sm:px-6 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky leading-tight">
+          <span class="block sm:inline">Day 2</span>
+          <span class="block sm:inline text-[11px] sm:text-sm font-normal opacity-85 sm:ml-1.5 whitespace-nowrap">1/11(月) 読谷・恩納</span>
         </button>
-        <button onclick="selectDay(3)" id="tab-day-3" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky">
-          Day 3 <span class="font-normal opacity-80 ml-1">1/12(火) 古宇利島・那覇</span>
+        <button onclick="selectDay(3)" id="tab-day-3" class="day-tab px-2 sm:px-6 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky leading-tight">
+          <span class="block sm:inline">Day 3</span>
+          <span class="block sm:inline text-[11px] sm:text-sm font-normal opacity-85 sm:ml-1.5 whitespace-nowrap">1/12(火) 古宇利島・那覇</span>
         </button>
       </div>
 
       <!-- Day 1 Tip Banner -->
-      <div id="day1-tip" class="mb-6 bg-gradient-to-r from-halekulani-sky via-white to-halekulani-sand border border-halekulani-gold/35 rounded-2xl p-4 sm:p-5 text-xs text-halekulani-navy">
-        <span class="font-bold text-halekulani-ocean">🌴 1日目（日曜）のポイント：</span>
-        首里城は天候次第（雨天時はスキップ可）。<strong>FLUFFY COCONUT 本店</strong>は土日祝16:00まで・売切れ次第終了のため、お取り置きDMをしておくと安心です。美浜アメリカンビレッジは<strong>18:00頃の日没〜冬季イルミネーション</strong>まで満喫できます。
+      <div id="day1-tip" class="mb-6 bg-gradient-to-r from-halekulani-sky via-white to-halekulani-sand border border-halekulani-gold/35 rounded-2xl p-4 sm:p-5 text-xs text-halekulani-navy leading-relaxed">
+        <div class="font-bold text-halekulani-ocean mb-1">🌴 1日目（日曜）のポイント</div>
+        <ul class="space-y-1 text-halekulani-charcoal/90">
+          <li>・首里城は天候次第（雨天時はスキップ可）</li>
+          <li>・<strong>FLUFFY COCONUT 本店</strong>は土日祝16:00まで・売切れ次第終了のためお取り置きDM推奨</li>
+          <li>・美浜アメリカンビレッジは18:00頃の日没〜冬季イルミネーションまで満喫</li>
+        </ul>
       </div>
 
       <!-- Day 3 Route Tip Banner -->
-      <div id="day3-tip" class="hidden mb-6 bg-gradient-to-r from-halekulani-sky via-white to-halekulani-sand border border-halekulani-gold/35 rounded-2xl p-4 sm:p-5 text-xs text-halekulani-navy flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <span class="font-bold text-halekulani-ocean">🏝️ 3日目ドライブのポイント：</span>
+      <div id="day3-tip" class="hidden mb-6 bg-gradient-to-r from-halekulani-sky via-white to-halekulani-sand border border-halekulani-gold/35 rounded-2xl p-4 sm:p-5 text-xs text-halekulani-navy leading-relaxed">
+        <div class="font-bold text-halekulani-ocean mb-1">🏝️ 3日目ドライブのポイント</div>
+        <p class="text-halekulani-charcoal/90">
           ハレクラニ（恩納村）から北の古宇利島へ行き、夕方那覇（セレブレンタカー返却・空港20:35発）へ戻るルートです。<strong>10:00〜10:15頃にチェックアウト</strong>すると、名護スタバ・KOURI SHRIMP・パリッティ・Tギャラリアまで余裕を持って回れます。
-        </div>
+        </p>
       </div>
 
       <!-- Timeline List -->
@@ -777,9 +784,9 @@
     ];
 
     let currentDay = 1;
-    // Use v11 keys so rental car shuttle text & layout updates load cleanly
-    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v11')) || DEFAULT_ITINERARY;
-    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v11')) || DEFAULT_PACKING;
+    // Use v12 keys so glass workshop, tabs & tip box wrap fixes load cleanly
+    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v12')) || DEFAULT_ITINERARY;
+    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v12')) || DEFAULT_PACKING;
 
     // Countdown Timer
     function updateCountdown() {
@@ -815,9 +822,9 @@
       currentDay = day;
       document.querySelectorAll('.day-tab').forEach((btn, idx) => {
         if (idx + 1 === day) {
-          btn.className = 'day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-halekulani-navy text-white shadow';
+          btn.className = 'day-tab px-2 sm:px-6 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-semibold transition bg-halekulani-navy text-white shadow leading-tight';
         } else {
-          btn.className = 'day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky';
+          btn.className = 'day-tab px-2 sm:px-6 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky leading-tight';
         }
       });
 
@@ -846,7 +853,7 @@
             <div>
               <span class="sm:hidden inline-block font-en text-sm font-bold text-halekulani-ocean mr-2">${item.time}</span>
               <h4 class="font-semibold text-sm sm:text-base text-halekulani-navy inline sm:block">${item.title}</h4>
-              ${item.note ? `<p class="text-xs text-halekulani-muted mt-1">${item.note}</p>` : ''}
+              ${item.note ? `<p class="text-xs text-halekulani-muted mt-1 leading-relaxed">${item.note}</p>` : ''}
             </div>
             <button onclick="deleteEvent(${index})" title="削除" class="text-xs text-gray-400 hover:text-red-500 opacity-70 sm:opacity-0 group-hover:opacity-100 transition px-1.5 py-0.5">
               ✕
@@ -879,7 +886,7 @@
     }
 
     function saveItinerary() {
-      localStorage.setItem('okinawa2027_itinerary_v11', JSON.stringify(itinerary));
+      localStorage.setItem('okinawa2027_itinerary_v12', JSON.stringify(itinerary));
     }
 
     // Spots Grid
@@ -940,12 +947,12 @@
 
     function togglePacking(idx) {
       packing[idx].done = !packing[idx].done;
-      localStorage.setItem('okinawa2027_packing_v11', JSON.stringify(packing));
+      localStorage.setItem('okinawa2027_packing_v12', JSON.stringify(packing));
       renderPacking();
     }
 
     const memoEl = document.getElementById('travel-memo');
-    memoEl.value = localStorage.getItem('okinawa2027_memo_v11') ||
+    memoEl.value = localStorage.getItem('okinawa2027_memo_v12') ||
 `【レンタカー】セレブレンタカー
 ・車種：CHEVROLET カマロ（White / 沖縄302わ9877）
 ・店舗：沖縄県那覇市山下町1-11（TEL: 098-859-3337）
@@ -965,7 +972,7 @@
 `;
 
     memoEl.addEventListener('input', () => {
-      localStorage.setItem('okinawa2027_memo_v11', memoEl.value);
+      localStorage.setItem('okinawa2027_memo_v12', memoEl.value);
       document.getElementById('memo-status').textContent = '保存しました ✓';
       setTimeout(() => {
         document.getElementById('memo-status').textContent = '自動保存されます';
@@ -974,9 +981,9 @@
 
     function resetAllData() {
       if (confirm('編集した日程やメモを初期状態に戻しますか？')) {
-        localStorage.removeItem('okinawa2027_itinerary_v11');
-        localStorage.removeItem('okinawa2027_packing_v11');
-        localStorage.removeItem('okinawa2027_memo_v11');
+        localStorage.removeItem('okinawa2027_itinerary_v12');
+        localStorage.removeItem('okinawa2027_packing_v12');
+        localStorage.removeItem('okinawa2027_memo_v12');
         location.reload();
       }
     }
