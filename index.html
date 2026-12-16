@@ -94,7 +94,7 @@
       </a>
       <nav class="hidden md:flex items-center gap-6 text-xs tracking-wider text-halekulani-muted font-medium">
         <a href="#flights" class="hover:text-halekulani-navy transition">フライト</a>
-        <a href="#stays" class="hover:text-halekulani-navy transition">宿泊・車・予約</a>
+        <a href="#stays" class="hover:text-halekulani-navy transition">宿泊・車・アクティビティ</a>
         <a href="#itinerary" class="hover:text-halekulani-navy transition">2泊3日日程</a>
         <a href="#spots" class="hover:text-halekulani-navy transition">行きたい場所リスト</a>
         <a href="#packing" class="hover:text-halekulani-navy transition">持ち物・メモ</a>
@@ -239,9 +239,9 @@
     <!-- Section 2: Accommodations, Rental Car & Reserved Activity -->
     <section id="stays" class="scroll-mt-20">
       <div class="text-center mb-8">
-        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">STAYS, CAR &amp; RESERVATIONS</p>
-        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">
-          <span class="inline-block">宿泊ホテル・</span><span class="inline-block">レンタカー・体験予約</span>
+        <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">STAYS, CAR &amp; ACTIVITIES</p>
+        <h2 class="font-jp-serif text-lg sm:text-3xl text-halekulani-navy mt-1 whitespace-nowrap">
+          宿泊・レンタカー・アクティビティ
         </h2>
         <p class="text-xs sm:text-sm text-halekulani-muted mt-2">住所・Map Code・電話番号をワンクリックでコピーできます</p>
       </div>
@@ -256,11 +256,11 @@
               </span>
               <span class="text-xs text-halekulani-muted">大人 2名</span>
             </div>
-            <h3 class="font-en text-2xl font-bold text-halekulani-navy tracking-wide">
+            <h3 class="font-en text-lg sm:text-2xl font-bold text-halekulani-navy tracking-wide whitespace-nowrap">
               BLUE STEAK WONDER CHATAN
             </h3>
             <p class="text-xs text-halekulani-ocean font-medium mt-1">
-              北谷・宮城海岸（砂辺）エリアのスタイリッシュコンドミニアム
+              北谷・宮城海岸（砂辺）エリアのコンドミニアム
             </p>
             <p class="text-sm text-halekulani-charcoal/85 leading-relaxed mt-4">
               美浜アメリカンビレッジまで車で約5〜6分の好立地。夕方に荷物を置いてから、サンセット・ディナー・冬季イルミネーションまで時間を気にせず満喫できます。
@@ -305,11 +305,11 @@
               </span>
               <span class="text-xs text-white/75">大人 2名</span>
             </div>
-            <h3 class="font-jp-serif text-2xl font-medium tracking-wide">
-              ハレクラニ沖縄 <span class="font-en text-base text-halekulani-goldLight block sm:inline sm:ml-1">Halekulani Okinawa</span>
+            <h3 class="font-jp-serif text-xl sm:text-2xl font-medium tracking-wide">
+              ハレクラニ沖縄 <span class="font-en text-sm sm:text-base text-halekulani-goldLight ml-1">Halekulani Okinawa</span>
             </h3>
             <p class="text-xs text-halekulani-goldLight mt-1">
-              「天国にふさわしい館」— 七色の白に包まれるラグジュアリーリゾート
+              「天国にふさわしい館」— 七色の白に包まれるリゾート
             </p>
             <p class="text-sm text-white/85 leading-relaxed mt-4">
               恩納村・名嘉真の全室オーシャンビューリゾート。おんなの駅（三矢本舗）やBlue Entrance Kitchenでグルメを楽しんだ後、15:00チェックインで温水インドアプールや温泉を満喫。
@@ -355,7 +355,7 @@
               </span>
               <span class="text-xs font-mono font-semibold text-halekulani-ocean">沖縄302わ9877</span>
             </div>
-            <h3 class="font-en text-2xl font-bold text-halekulani-navy">
+            <h3 class="font-en text-xl sm:text-2xl font-bold text-halekulani-navy">
               CHEVROLET カマロ <span class="text-sm font-sansJp font-normal text-halekulani-muted">（White）</span>
             </h3>
             <p class="text-xs text-halekulani-ocean font-medium mt-1">
@@ -402,7 +402,7 @@
               </span>
               <span class="text-xs text-halekulani-muted">じゃらん予約</span>
             </div>
-            <h3 class="font-jp-serif text-xl font-medium text-halekulani-navy">
+            <h3 class="font-jp-serif text-lg sm:text-xl font-medium text-halekulani-navy">
               源河源吉琉球ガラス工房 — 吹きガラス体験
             </h3>
             <p class="text-xs text-halekulani-ocean font-medium mt-1">
@@ -774,9 +774,9 @@
     ];
 
     let currentDay = 1;
-    // Use v9 keys so flight card cleanups load cleanly
-    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v9')) || DEFAULT_ITINERARY;
-    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v9')) || DEFAULT_PACKING;
+    // Use v10 keys so heading & hotel title wrap fixes load cleanly
+    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v10')) || DEFAULT_ITINERARY;
+    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v10')) || DEFAULT_PACKING;
 
     // Countdown Timer
     function updateCountdown() {
@@ -876,7 +876,7 @@
     }
 
     function saveItinerary() {
-      localStorage.setItem('okinawa2027_itinerary_v9', JSON.stringify(itinerary));
+      localStorage.setItem('okinawa2027_itinerary_v10', JSON.stringify(itinerary));
     }
 
     // Spots Grid
@@ -937,12 +937,12 @@
 
     function togglePacking(idx) {
       packing[idx].done = !packing[idx].done;
-      localStorage.setItem('okinawa2027_packing_v9', JSON.stringify(packing));
+      localStorage.setItem('okinawa2027_packing_v10', JSON.stringify(packing));
       renderPacking();
     }
 
     const memoEl = document.getElementById('travel-memo');
-    memoEl.value = localStorage.getItem('okinawa2027_memo_v9') ||
+    memoEl.value = localStorage.getItem('okinawa2027_memo_v10') ||
 `【レンタカー】セレブレンタカー
 ・車種：CHEVROLET カマロ（White / 沖縄302わ9877）
 ・店舗：沖縄県那覇市山下町1-11（TEL: 098-859-3337）
@@ -962,7 +962,7 @@
 `;
 
     memoEl.addEventListener('input', () => {
-      localStorage.setItem('okinawa2027_memo_v9', memoEl.value);
+      localStorage.setItem('okinawa2027_memo_v10', memoEl.value);
       document.getElementById('memo-status').textContent = '保存しました ✓';
       setTimeout(() => {
         document.getElementById('memo-status').textContent = '自動保存されます';
@@ -971,9 +971,9 @@
 
     function resetAllData() {
       if (confirm('編集した日程やメモを初期状態に戻しますか？')) {
-        localStorage.removeItem('okinawa2027_itinerary_v9');
-        localStorage.removeItem('okinawa2027_packing_v9');
-        localStorage.removeItem('okinawa2027_memo_v9');
+        localStorage.removeItem('okinawa2027_itinerary_v10');
+        localStorage.removeItem('okinawa2027_packing_v10');
+        localStorage.removeItem('okinawa2027_memo_v10');
         location.reload();
       }
     }
