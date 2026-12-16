@@ -117,8 +117,8 @@
         冬の沖縄、ふたりの特等席へ。
       </h1>
       <p class="text-sm sm:text-base text-white/85 max-w-2xl mx-auto leading-relaxed font-light mb-8">
-        相棒は白いシボレー・カマロ。1泊目は北谷の海辺、2泊目は「ハレクラニ沖縄」へ。<br class="hidden sm:inline">
-        琉球ガラス体験から名護の絶景スタバ・古宇利島ドライブまで巡る2泊3日プランです。
+        相棒は白いシボレー・カマロ。1泊目は北谷の海辺、2日目は琉球ガラス体験とおんなの駅（三矢本舗）・タコスを経て「ハレクラニ沖縄」へ。<br class="hidden sm:inline">
+        3日目は名護の絶景スタバから古宇利島まで巡る2泊3日プランです。
       </p>
 
       <!-- Live Countdown -->
@@ -328,7 +328,7 @@
               「天国にふさわしい館」— 七色の白に包まれるラグジュアリーリゾート
             </p>
             <p class="text-sm text-white/85 leading-relaxed mt-4">
-              恩納村・名嘉真の全室オーシャンビューリゾート。Blue Entrance Kitchenでタコスランチを楽しんだ後、15:00チェックインで温水インドアプールや温泉・スパを満喫。
+              恩納村・名嘉真の全室オーシャンビューリゾート。おんなの駅（三矢本舗）やBlue Entrance Kitchenでグルメを楽しんだ後、15:00チェックインで温水インドアプールや温泉を満喫。
             </p>
 
             <div class="mt-5 p-4 rounded-xl bg-white/10 space-y-2.5 text-xs">
@@ -459,7 +459,7 @@
         <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">ITINERARY</p>
         <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">2泊3日 タイムライン</h2>
         <p class="text-xs sm:text-sm text-halekulani-muted mt-2">
-          カマロでの受取〜返却まで含めた全行程タイムラインです
+          2日目の「おんなの駅 なかゆくい市場（三矢本舗）」も組み込んだ最新ルートです
         </p>
       </div>
 
@@ -469,7 +469,7 @@
           Day 1 <span class="font-normal opacity-80 ml-1">1/10(日) 首里城・北谷</span>
         </button>
         <button onclick="selectDay(2)" id="tab-day-2" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky">
-          Day 2 <span class="font-normal opacity-80 ml-1">1/11(月) ガラス・ハレクラニ</span>
+          Day 2 <span class="font-normal opacity-80 ml-1">1/11(月) ガラス・おんなの駅・ハレクラニ</span>
         </button>
         <button onclick="selectDay(3)" id="tab-day-3" class="day-tab px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-halekulani-navy border border-halekulani-gold/30 hover:bg-halekulani-sky">
           Day 3 <span class="font-normal opacity-80 ml-1">1/12(火) 名護スタバ・古宇利島</span>
@@ -521,7 +521,7 @@
           🌴 1日目（首里城・カデナ）
         </button>
         <button onclick="filterSpots('day2')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30" data-cat="day2">
-          ✨ 2日目（ガラス体験・タコス）
+          ✨ 2日目（ガラス・おんなの駅・タコス）
         </button>
         <button onclick="filterSpots('day3')" class="spot-filter px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-halekulani-navy border border-halekulani-gold/30" data-cat="day3">
           🏝️ 3日目（名護スタバ・古宇利島・那覇）
@@ -628,13 +628,23 @@
         mapQuery: '源河源吉琉球ガラス工房 読谷村座喜味1369-1'
       },
       {
+        id: 'spot-onnanoeki',
+        category: 'day2',
+        tag: '2日目・道の駅＆食べ歩き',
+        title: 'おんなの駅 なかゆくい市場（三矢本舗）',
+        area: '恩納村仲泊1656-9',
+        drive: 'ガラス工房から車で約10分',
+        desc: '恩納村の人気産直市場！「琉球銘菓 三矢本舗」の揚げたてサーターアンダギー（紅芋・モカ・ドラゴンボール等）や南国スイーツ・お土産探しに最適。',
+        mapQuery: 'おんなの駅 なかゆくい市場 沖縄県国頭郡恩納村仲泊1656-9'
+      },
+      {
         id: 'spot-bek',
         category: 'day2',
         tag: '2日目・ランチ',
         title: 'Blue Entrance Kitchen 沖縄総本店',
         area: '恩納村前兼久',
-        drive: 'ガラス工房から車で約15分',
-        desc: '大人気の絶品タコス専門店！読谷村での吹きガラス体験（11:15終了）のあと、ハレクラニへ向かう途中のランチに完璧な動線。',
+        drive: 'おんなの駅から車で約5分',
+        desc: '大人気の絶品タコス専門店！おんなの駅で三矢本舗のアンダギーを買ったあと、すぐ北にあるこちらでタコスランチへ。',
         mapQuery: 'Blue Entrance Kitchen 沖縄総本店'
       },
       {
@@ -701,7 +711,8 @@
       2: [
         { time: '09:15', title: 'BLUE STEAK WONDER CHATAN チェックアウト', note: '読谷村座喜味へ車で約20分（9:50頃到着目標）' },
         { time: '10:00', title: '【予約済】源河源吉琉球ガラス工房 吹きガラス体験', note: '10:00集合 / 10:15〜11:15体験（読谷村字座喜味1369-1）' },
-        { time: '12:00', title: '【ランチ】Blue Entrance Kitchen 沖縄総本店', note: '恩納村・前兼久（ガラス工房から車で約15分・絶品タコス！）' },
+        { time: '11:45', title: '【寄り道】おんなの駅 なかゆくい市場（三矢本舗）', note: '恩納村仲泊1656-9（三矢本舗のサーターアンダギー＆お土産チェック）' },
+        { time: '12:45', title: '【ランチ】Blue Entrance Kitchen 沖縄総本店', note: '恩納村・前兼久（おんなの駅から車で約5分・絶品タコス！）' },
         { time: '15:00', title: 'ハレクラニ沖縄 チェックイン', note: '恩納村名嘉真1967-1（七色の白に包まれる贅沢ステイ）' },
         { time: '16:30', title: '温水インドアプール・サンセット鑑賞・ホテルディナー', note: '館内でゆったりリゾート時間を満喫' }
       ],
@@ -730,9 +741,9 @@
     ];
 
     let currentDay = 1;
-    // Use v4 keys so rental car updates load cleanly
-    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v4')) || DEFAULT_ITINERARY;
-    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v4')) || DEFAULT_PACKING;
+    // Use v5 keys so Onna-no-Eki update loads cleanly
+    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v5')) || DEFAULT_ITINERARY;
+    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v5')) || DEFAULT_PACKING;
 
     // Countdown Timer
     function updateCountdown() {
@@ -834,7 +845,7 @@
     }
 
     function saveItinerary() {
-      localStorage.setItem('okinawa2027_itinerary_v4', JSON.stringify(itinerary));
+      localStorage.setItem('okinawa2027_itinerary_v5', JSON.stringify(itinerary));
     }
 
     // Spots Grid
@@ -895,12 +906,12 @@
 
     function togglePacking(idx) {
       packing[idx].done = !packing[idx].done;
-      localStorage.setItem('okinawa2027_packing_v4', JSON.stringify(packing));
+      localStorage.setItem('okinawa2027_packing_v5', JSON.stringify(packing));
       renderPacking();
     }
 
     const memoEl = document.getElementById('travel-memo');
-    memoEl.value = localStorage.getItem('okinawa2027_memo_v4') ||
+    memoEl.value = localStorage.getItem('okinawa2027_memo_v5') ||
 `【レンタカー】セレブレンタカー
 ・車種：CHEVROLET カマロ（White / 沖縄302わ9877）
 ・店舗：沖縄県那覇市山下町1-11（TEL: 098-859-3337）
@@ -910,17 +921,17 @@
 ・住所：沖縄県中頭郡北谷町浜川117-26
 ・Map Code：33 584 058*36
 
-【2日目 10:00予約済】源河源吉琉球ガラス工房（じゃらん予約）
-・集合：2027/01/11(月) 10:00（体験 10:15〜11:15）
-・住所：沖縄県中頭郡読谷村字座喜味1369-1
-・TEL：098-982-9912
+【2日目】読谷〜恩納村ルート
+・10:00 源河源吉琉球ガラス工房（読谷村字座喜味1369-1 / 098-982-9912）
+・11:45 おんなの駅 なかゆくい市場（恩納村仲泊1656-9 / 三矢本舗）
+・12:45 Blue Entrance Kitchen 沖縄総本店（恩納村前兼久）
 
 【2泊目】ハレクラニ沖縄
 ・住所：沖縄県国頭郡恩納村名嘉真1967-1
 `;
 
     memoEl.addEventListener('input', () => {
-      localStorage.setItem('okinawa2027_memo_v4', memoEl.value);
+      localStorage.setItem('okinawa2027_memo_v5', memoEl.value);
       document.getElementById('memo-status').textContent = '保存しました ✓';
       setTimeout(() => {
         document.getElementById('memo-status').textContent = '自動保存されます';
@@ -929,9 +940,9 @@
 
     function resetAllData() {
       if (confirm('編集した日程やメモを初期状態に戻しますか？')) {
-        localStorage.removeItem('okinawa2027_itinerary_v4');
-        localStorage.removeItem('okinawa2027_packing_v4');
-        localStorage.removeItem('okinawa2027_memo_v4');
+        localStorage.removeItem('okinawa2027_itinerary_v5');
+        localStorage.removeItem('okinawa2027_packing_v5');
+        localStorage.removeItem('okinawa2027_memo_v5');
         location.reload();
       }
     }
