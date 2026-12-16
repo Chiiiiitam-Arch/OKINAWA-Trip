@@ -182,7 +182,6 @@
                   <div class="w-full border-t border-dashed border-halekulani-gold"></div>
                   <span class="px-2 bg-white text-halekulani-ocean text-sm">✈️</span>
                 </div>
-                <div class="text-[11px] text-halekulani-ocean font-medium mt-1">10:00空港お迎え有り</div>
               </div>
               <div class="text-right">
                 <div class="font-en text-3xl font-bold text-halekulani-navy">OKA</div>
@@ -221,7 +220,6 @@
                   <div class="w-full border-t border-dashed border-halekulani-gold"></div>
                   <span class="px-2 bg-white text-halekulani-ocean text-sm">✈️</span>
                 </div>
-                <div class="text-[11px] text-halekulani-ocean font-medium mt-1">夜便で古宇利島も満喫</div>
               </div>
               <div class="text-right">
                 <div class="font-en text-3xl font-bold text-halekulani-navy">UKB</div>
@@ -242,7 +240,9 @@
     <section id="stays" class="scroll-mt-20">
       <div class="text-center mb-8">
         <p class="font-en text-xs tracking-[0.3em] uppercase text-halekulani-gold font-semibold">STAYS, CAR &amp; RESERVATIONS</p>
-        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">宿泊ホテル・レンタカー・体験予約</h2>
+        <h2 class="font-jp-serif text-2xl sm:text-3xl text-halekulani-navy mt-1">
+          <span class="inline-block">宿泊ホテル・</span><span class="inline-block">レンタカー・体験予約</span>
+        </h2>
         <p class="text-xs sm:text-sm text-halekulani-muted mt-2">住所・Map Code・電話番号をワンクリックでコピーできます</p>
       </div>
 
@@ -774,9 +774,9 @@
     ];
 
     let currentDay = 1;
-    // Use v8 keys so layout & hero updates load cleanly
-    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v8')) || DEFAULT_ITINERARY;
-    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v8')) || DEFAULT_PACKING;
+    // Use v9 keys so flight card cleanups load cleanly
+    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v9')) || DEFAULT_ITINERARY;
+    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v9')) || DEFAULT_PACKING;
 
     // Countdown Timer
     function updateCountdown() {
@@ -876,7 +876,7 @@
     }
 
     function saveItinerary() {
-      localStorage.setItem('okinawa2027_itinerary_v8', JSON.stringify(itinerary));
+      localStorage.setItem('okinawa2027_itinerary_v9', JSON.stringify(itinerary));
     }
 
     // Spots Grid
@@ -937,12 +937,12 @@
 
     function togglePacking(idx) {
       packing[idx].done = !packing[idx].done;
-      localStorage.setItem('okinawa2027_packing_v8', JSON.stringify(packing));
+      localStorage.setItem('okinawa2027_packing_v9', JSON.stringify(packing));
       renderPacking();
     }
 
     const memoEl = document.getElementById('travel-memo');
-    memoEl.value = localStorage.getItem('okinawa2027_memo_v8') ||
+    memoEl.value = localStorage.getItem('okinawa2027_memo_v9') ||
 `【レンタカー】セレブレンタカー
 ・車種：CHEVROLET カマロ（White / 沖縄302わ9877）
 ・店舗：沖縄県那覇市山下町1-11（TEL: 098-859-3337）
@@ -962,7 +962,7 @@
 `;
 
     memoEl.addEventListener('input', () => {
-      localStorage.setItem('okinawa2027_memo_v8', memoEl.value);
+      localStorage.setItem('okinawa2027_memo_v9', memoEl.value);
       document.getElementById('memo-status').textContent = '保存しました ✓';
       setTimeout(() => {
         document.getElementById('memo-status').textContent = '自動保存されます';
@@ -971,9 +971,9 @@
 
     function resetAllData() {
       if (confirm('編集した日程やメモを初期状態に戻しますか？')) {
-        localStorage.removeItem('okinawa2027_itinerary_v8');
-        localStorage.removeItem('okinawa2027_packing_v8');
-        localStorage.removeItem('okinawa2027_memo_v8');
+        localStorage.removeItem('okinawa2027_itinerary_v9');
+        localStorage.removeItem('okinawa2027_packing_v9');
+        localStorage.removeItem('okinawa2027_memo_v9');
         location.reload();
       }
     }
