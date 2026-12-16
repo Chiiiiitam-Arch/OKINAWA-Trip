@@ -362,14 +362,17 @@
               セレブレンタカー（Celeb Rent-A-Car）
             </p>
 
-            <div class="mt-4 p-4 rounded-xl bg-halekulani-sand space-y-2 text-xs">
-              <div class="flex justify-between">
-                <span class="text-halekulani-muted">利用期間</span>
-                <span class="font-semibold text-halekulani-navy">2027/1/10(日) 10:00 〜 1/12(火)</span>
+            <div class="mt-4 p-4 rounded-xl bg-halekulani-sand space-y-2.5 text-xs">
+              <div>
+                <span class="text-halekulani-muted block">利用期間</span>
+                <span class="font-semibold text-halekulani-navy">2027年1月10日(日) 10:00 〜 1月12日(火)</span>
               </div>
-              <div class="flex justify-between">
-                <span class="text-halekulani-muted">お出迎え / お見送り</span>
-                <span class="font-medium text-halekulani-navy">10:00空港お迎え有（ANA2525） / 返却時お送り</span>
+              <div class="pt-2 border-t border-halekulani-gold/15">
+                <span class="text-halekulani-muted block">空港送迎</span>
+                <span class="font-medium text-halekulani-navy leading-relaxed block">
+                  往路：那覇空港お迎え（10:00着・NH 2525）<br>
+                  復路：店舗返却後、空港へお送り
+                </span>
               </div>
               <div class="pt-2 border-t border-halekulani-gold/15 flex items-center justify-between gap-2">
                 <div>
@@ -732,7 +735,7 @@
     const DEFAULT_ITINERARY = {
       1: [
         { time: '07:50', title: '神戸空港（UKB）出発 — NH 2525（6J運航）', note: '7:10頃までに空港到着・手荷物預け' },
-        { time: '10:00', title: '那覇空港（OKA）到着・セレブレンタカーお迎え', note: 'ANA2525便お迎え有り（那覇市山下町1-11）→ カマロ（White / 沖縄302わ9877）受取' },
+        { time: '10:00', title: '那覇空港（OKA）到着・セレブレンタカーお迎え', note: 'NH 2525便お迎え（那覇市山下町1-11）→ カマロ（White / 沖縄302わ9877）受取' },
         { time: '11:15', title: '【天候次第】首里城公園 立ち寄り', note: '那覇市首里金城町1-2（雨天時や時間を優先する場合はスキップして中部へ直行）' },
         { time: '12:25', title: '【グルメ】沖縄イイダコ屋（うるマルシェ内）', note: 'うるま市前原183-2（丸ごとイイダコ焼きで小腹満たし）' },
         { time: '13:10', title: '【ランチ】チャーリー多幸寿 本店', note: '沖縄市中央4-11-5（老舗の絶品タコス！売切れ次第終了）' },
@@ -774,9 +777,9 @@
     ];
 
     let currentDay = 1;
-    // Use v10 keys so heading & hotel title wrap fixes load cleanly
-    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v10')) || DEFAULT_ITINERARY;
-    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v10')) || DEFAULT_PACKING;
+    // Use v11 keys so rental car shuttle text & layout updates load cleanly
+    let itinerary = JSON.parse(localStorage.getItem('okinawa2027_itinerary_v11')) || DEFAULT_ITINERARY;
+    let packing = JSON.parse(localStorage.getItem('okinawa2027_packing_v11')) || DEFAULT_PACKING;
 
     // Countdown Timer
     function updateCountdown() {
@@ -876,7 +879,7 @@
     }
 
     function saveItinerary() {
-      localStorage.setItem('okinawa2027_itinerary_v10', JSON.stringify(itinerary));
+      localStorage.setItem('okinawa2027_itinerary_v11', JSON.stringify(itinerary));
     }
 
     // Spots Grid
@@ -937,16 +940,16 @@
 
     function togglePacking(idx) {
       packing[idx].done = !packing[idx].done;
-      localStorage.setItem('okinawa2027_packing_v10', JSON.stringify(packing));
+      localStorage.setItem('okinawa2027_packing_v11', JSON.stringify(packing));
       renderPacking();
     }
 
     const memoEl = document.getElementById('travel-memo');
-    memoEl.value = localStorage.getItem('okinawa2027_memo_v10') ||
+    memoEl.value = localStorage.getItem('okinawa2027_memo_v11') ||
 `【レンタカー】セレブレンタカー
 ・車種：CHEVROLET カマロ（White / 沖縄302わ9877）
 ・店舗：沖縄県那覇市山下町1-11（TEL: 098-859-3337）
-・メモ：1/10 10:00空港お迎え有り / 受付時保険確認
+・送迎：往路10:00空港お迎え（NH 2525） / 復路返却後空港お送り
 
 【1泊目】BLUE STEAK WONDER CHATAN
 ・住所：沖縄県中頭郡北谷町浜川117-26
@@ -962,7 +965,7 @@
 `;
 
     memoEl.addEventListener('input', () => {
-      localStorage.setItem('okinawa2027_memo_v10', memoEl.value);
+      localStorage.setItem('okinawa2027_memo_v11', memoEl.value);
       document.getElementById('memo-status').textContent = '保存しました ✓';
       setTimeout(() => {
         document.getElementById('memo-status').textContent = '自動保存されます';
@@ -971,9 +974,9 @@
 
     function resetAllData() {
       if (confirm('編集した日程やメモを初期状態に戻しますか？')) {
-        localStorage.removeItem('okinawa2027_itinerary_v10');
-        localStorage.removeItem('okinawa2027_packing_v10');
-        localStorage.removeItem('okinawa2027_memo_v10');
+        localStorage.removeItem('okinawa2027_itinerary_v11');
+        localStorage.removeItem('okinawa2027_packing_v11');
+        localStorage.removeItem('okinawa2027_memo_v11');
         location.reload();
       }
     }
